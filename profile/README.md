@@ -12,7 +12,7 @@ to autonomous orchestration.
 |---|---|---|
 | [responsible-mlops-risk-engine](https://github.com/ai-systems-architect/responsible-mlops-risk-engine) | Predictions | Live |
 | [trust-layer-rag](https://github.com/ai-systems-architect/trust-layer-rag) | Retrieval | Live |
-| [trust-layer-agent](https://github.com/ai-systems-architect/trust-layer-agent) | Reasoning | In Build |
+| [trust-layer-agent](https://github.com/ai-systems-architect/trust-layer-agent) | Reasoning | Live |
 | [trust-layer-multiagent](https://github.com/ai-systems-architect/trust-layer-multiagent) | Orchestration | In Planning |
 
 → [raghudevayajanam.com](https://raghudevayajanam.com)
